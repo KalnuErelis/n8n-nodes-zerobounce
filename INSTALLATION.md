@@ -90,5 +90,14 @@ Once installed, you can use these operations:
 
 ## Version
 
-Current version: **0.1.0**
+Current version: **0.2.0**
+
+### What's New in 0.2.0
+
+- ✅ **AI Scoring** - Single email and bulk file operations
+- ✅ **Email Finder** - Find emails from names and domains
+- ✅ **Domain Search** - Search all emails for a domain
+- ✅ **Enhanced Bulk Operations** - CSV file upload with webhook notifications
+- ✅ **Resource-Based Structure** - Better organized operations
+- ✅ **Improved Error Handling** - More robust validation and error messages
 
