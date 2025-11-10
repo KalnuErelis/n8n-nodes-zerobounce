@@ -11,7 +11,7 @@ export class ZeroBounce implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'ZeroBounce',
 		name: 'zeroBounce',
-		icon: 'file:zerobounce.svg',
+		icon: 'file:zerobounce.png',
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["resource"] + ": " + $parameter["operation"]}}',
