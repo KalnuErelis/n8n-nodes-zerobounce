@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-zerobounce",
+  "version": "0.1.0",
+  "description": "n8n community node for the ZeroBounce email validation API",
+  "license": "MIT",
+  "homepage": "https://github.com/KalnuErelis/n8n-nodes-zerobounce#readme",
+  "keywords": [
+    "n8n-community-node-package",
+    "zerobounce",
+    "email-validation",
+    "email-verification"
+  ],
+  "author": {
+    "name": "Community",
+    "email": "support@zerobounce.net"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KalnuErelis/n8n-nodes-zerobounce.git"
+  },
+  "scripts": {
+    "build": "tsc && gulp build:icons",
+    "dev": "tsc --watch",
+    "format": "prettier nodes credentials --write",
+    "lint": "eslint nodes credentials package.json",
+    "lintfix": "eslint nodes credentials package.json --fix",
+    "prepublishOnly": "npm run build && npm run lint"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/ZeroBounceApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ZeroBounce/ZeroBounce.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@typescript-eslint/parser": "^7.7.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-n8n-nodes-base": "^1.16.1",
+    "gulp": "^4.0.2",
+    "n8n-workflow": "^1.50.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.40.0"
+  }
+}
+
